@@ -1,111 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tarjeta de Cumpleaños Emo</title>
-  <style>
-    body {
-      margin: 40px;
-      padding: 40px;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: #fff;
-      border: 4px dashed red;
-      box-sizing: border-box;
-    }
-
-    .container {
-      max-width: 700px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .row {
-      display: flex;
-      justify-content: center;
-      gap: 40px;
-      margin-bottom: 30px;
-      flex-wrap: wrap;
-    }
-
-    .img-card {
-      background: #fff;
-      border-radius: 12px;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-      padding: 10px;
-      width: 150px;
-      height: 150px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .img-card img {
-      max-width: 100%;
-      max-height: 100%;
-    }
-
-    h1 {
-      font-size: 3em;
-      color: #e11d48;
-      font-family: 'Comic Sans MS', cursive;
-      text-shadow: 2px 2px #aaa;
-      margin-bottom: 10px;
-    }
-
-    .message {
-      font-size: 1.2em;
-      color: #444;
-      margin-bottom: 30px;
-    }
-
-    .message span {
-      font-size: 1.4em;
-    }
-
-    .quote {
-      font-style: italic;
-      margin: 40px 0 20px;
-      color: #555;
-      border-top: 1px solid #999;
-      padding-top: 20px;
-    }
-
-    .footer-img {
-      display: flex;
-      justify-content: center;
-      margin-top: 10px;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0318">
+  <title>Birthday Era — 39</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
-  <div class="container">
-    <div class="row">
-      <div class="img-card">
-        <img src="marcelin.png" alt="marcelin">
-      </div>
-      <div class="img-card">
-        <img src="max.png" alt="Max">
-      </div>
+<main class="cover">
+  <div class="background-glow"></div>
+
+  <img class="asset asset--stars" src="assets/stars.png" alt="">
+  <img class="asset asset--skyline" src="assets/skyline.png" alt="">
+
+  <img
+    class="asset asset--lights"
+    src="assets/string-lights.png"
+    alt=""
+    aria-hidden="true">
+
+  <aside class="lyric lyric--left">
+    <strong>Long live</strong>
+    <span>all the magic we made</span>
+  </aside>
+
+  <aside class="lyric lyric--right">
+    <strong>This night</strong>
+    <span>is sparkling</span>
+  </aside>
+
+  <section class="hero">
+    <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+    <h1>Happy Birthday</h1>
+
+    <div class="age-wrap">
+      <span class="ray ray--l1"></span>
+      <span class="ray ray--l2"></span>
+      <span class="ray ray--l3"></span>
+      <div class="age">39</div>
+      <span class="ray ray--r1"></span>
+      <span class="ray ray--r2"></span>
+      <span class="ray ray--r3"></span>
     </div>
 
-    <h1>¡Feliz Cumpleaños!</h1>
+    <p class="to-the">TO THE BIGGEST</p>
+    <p class="swiftie">Swiftie Ever</p>
+    <p class="era">It’s your era. <span>♡</span></p>
+  </section>
 
-    <div class="message">
-      Que tu día esté lleno de ronroneos, abrazos sinceros y música que te haga sentir vivo.<br>
-      Porque entre maullidos y guitarras, el corazón late más fuerte. <span>⚫️💚</span>
-    </div>
+  <section class="message-card">
+    <div class="message-divider"><span></span><b>♡</b><span></span></div>
 
-    <div class="quote">
-      “Lo que nos gusta puede doler... pero lo celebramos igual.”<br>
-      &ndash; PXNDX
-    </div>
+    <p><em>Hoy celebramos mucho más que un cumpleaños.</em></p>
 
-    <div class="footer-img">
-      <div class="img-card">
-        <img src="panda.png" alt="Logo Panda">
-      </div>
+    <p>
+      Celebramos a alguien que encontró canciones para cada etapa de su vida,
+      convirtió cada recuerdo en una historia y cada día en una
+      <strong>nueva era.</strong>
+    </p>
+
+    <p>
+      Que este nuevo capítulo esté lleno de conciertos inesperados, sueños
+      cumplidos, personas que canten contigo y momentos que merezcan repetirse
+      una y otra vez.
+    </p>
+
+    <p>Porque las mejores historias todavía están por escribirse.</p>
+
+    <div class="message-divider message-divider--bottom">
+      <span></span><b>♡</b><span></span>
     </div>
-  </div>
+  </section>
+
+  <img class="asset asset--bracelets" src="assets/bracelets.png" alt="Pulseras Swiftie">
+  <img class="asset asset--note" src="assets/paper-note.png" alt="Nota decorativa">
+  <img class="asset asset--guitar" src="assets/guitar.png" alt="Guitarra decorada">
+  <img class="asset asset--vinyl" src="assets/vinyl.png" alt="Disco de vinilo">
+
+  <footer class="footer-label">
+    <span>♡</span> HAPPY BIRTHDAY SWIFTIE! <span>♡</span>
+  </footer>
+</main>
 </body>
 </html>
