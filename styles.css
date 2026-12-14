@@ -1,9 +1,9 @@
 *{box-sizing:border-box}
 :root{color-scheme:light;--ink:#342015;--wine:#761c22}
 body{margin:0;background:#25201e;font-family:Georgia,serif;color:var(--ink)}
-.card{position:relative;isolation:isolate;overflow:hidden;width:min(195.9mm,calc(100% - 20px));aspect-ratio:195.9/259.4;margin:18px auto 0;container-type:inline-size;background:radial-gradient(ellipse at 50% 65%,#57442c,#152439 65%,#101929);box-shadow:0 8px 35px #0007}
+.card{position:relative;isolation:isolate;overflow:hidden;width:min(195.9mm,calc(100% - 20px));aspect-ratio:195.9/259.4;margin:18px auto 0;container-type:inline-size;background:#dfb16d url('assets/parchment-scroll.webp') center / 220% 220% no-repeat;box-shadow:0 8px 35px #0007}
 .art{position:absolute;display:block;pointer-events:none;user-select:none}
-.scene{inset:0;width:100%;height:100%;object-fit:fill;z-index:1}
+.scene{inset:0;width:100%;height:100%;object-fit:fill;z-index:1;clip-path:inset(2.6% 3.5% 2.8% 3.5%)}
 .parchment{left:7%;top:30%;width:86%;height:50%;z-index:2;filter:drop-shadow(0 .6cqw 1cqw #20110888)}
 .frame{inset:0;width:100%;height:100%;z-index:6}
 .greeting{position:absolute;z-index:5;top:34%;left:13%;width:74%;text-align:center}
