@@ -1,0 +1,1 @@
+document.getElementById("print").addEventListener("click",async()=>{if(document.fonts)await document.fonts.ready;await Promise.all(Array.from(document.images,img=>img.decode().catch(()=>{})));window.print();});
