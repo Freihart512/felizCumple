@@ -3,19 +3,16 @@
 body{margin:0;background:#25201e;font-family:Georgia,serif;color:var(--ink)}
 .card{position:relative;isolation:isolate;overflow:hidden;width:min(195.9mm,calc(100% - 20px));aspect-ratio:195.9/259.4;margin:18px auto 0;container-type:inline-size;background:radial-gradient(ellipse at 50% 65%,#57442c,#152439 65%,#101929);box-shadow:0 8px 35px #0007}
 .art{position:absolute;display:block;pointer-events:none;user-select:none}
-.castle{top:0;left:0;width:100%;height:37.3%;object-fit:fill;z-index:1;clip-path:inset(1.8% 2.4% 0);mask-image:linear-gradient(#000 87%,transparent)}
-.parchment{left:5%;top:29%;width:90%;height:62%;z-index:2;filter:drop-shadow(0 .6cqw 1cqw #20110888)}
-.books{left:0;bottom:0;width:43.7%;height:43.54%;z-index:4;clip-path:inset(0 0 2% 2%);mask-image:linear-gradient(transparent,#000 8%)}
-.gifts{right:0;bottom:0;width:31.37%;height:44.6%;z-index:4;clip-path:inset(0 2% 2% 0);mask-image:linear-gradient(transparent,#000 8%)}
-.snitch{left:32.2%;bottom:0;width:55.2%;height:12.1%;z-index:4;mask-image:linear-gradient(transparent,#000 20%)}
+.scene{inset:0;width:100%;height:100%;object-fit:fill;z-index:1}
+.parchment{left:7%;top:30%;width:86%;height:50%;z-index:2;filter:drop-shadow(0 .6cqw 1cqw #20110888)}
 .frame{inset:0;width:100%;height:100%;z-index:6}
 .greeting{position:absolute;z-index:5;top:34%;left:13%;width:74%;text-align:center}
 .greeting h1{margin:0;font:400 10.4cqw/1.02 "Metal Mania",Georgia,serif;letter-spacing:.005em;color:var(--wine);-webkit-text-stroke:.07cqw #4d2015;text-shadow:.12cqw .18cqw #bd8840;white-space:nowrap}
-.greeting p{max-width:76%;margin:1.2cqw auto;font:italic 600 3.65cqw/1.22 "Cormorant Garamond",Georgia,serif}
+.greeting p{max-width:76%;margin:.9cqw auto;font:italic 600 3.55cqw/1.18 "Cormorant Garamond",Georgia,serif}
 .divider{display:block;width:70%;height:auto;margin:.8cqw auto;pointer-events:none}
 .divider-star{width:66%}
 .divider-crest{width:68%}
-.greeting footer{position:relative;width:72%;aspect-ratio:1523/438;margin:1.5cqw auto 0;display:grid;place-items:center;color:var(--wine);font:400 3.8cqw/1.2 "Great Vibes",Georgia,cursive}
+.greeting footer{position:relative;width:70%;aspect-ratio:1523/438;margin:1cqw auto 0;display:grid;place-items:center;color:var(--wine);font:400 3.8cqw/1.2 "Great Vibes",Georgia,cursive}
 .greeting footer img{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 .greeting footer span{padding:0 8%;position:relative;top:-.4cqw}
 .toolbar{display:flex;justify-content:center;padding:20px}
