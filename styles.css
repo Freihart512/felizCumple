@@ -14,7 +14,7 @@ body{margin:0;background:#25201e;font-family:Georgia,serif;color:var(--ink)}
 .divider-crest{width:68%}
 .greeting footer{position:relative;width:70%;aspect-ratio:1523/438;margin:1cqw auto 0;display:grid;place-items:center;color:var(--wine);font:400 3.8cqw/1.2 "Great Vibes",Georgia,cursive}
 .greeting footer img{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.signature-text{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.signature-text text{font-family:"Great Vibes",Georgia,cursive;font-size:112px;fill:var(--wine)}
+.signature-text{position:absolute;inset:0;width:100%;height:100%;overflow:visible;margin-top:8px}.signature-text text{font-family:"Great Vibes",Georgia,cursive;font-size:112px;fill:var(--wine)}
 .toolbar{display:flex;justify-content:center;padding:20px}
 button{font:600 14px system-ui,sans-serif;padding:10px 20px;border:1px solid #b48a48;border-radius:5px;background:#f7e5bf;color:#442718;cursor:pointer}
 @page{size:letter portrait;margin:10mm}
